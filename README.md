@@ -23,7 +23,7 @@
 ```typescript
 const subham_bat: Developer = {
   name:      "Subham Biswas",
-  role:      "Frontend or full-stack engineer",
+  role:      "Full-stack engineer",
   location:  "Building from the open web",
   currently: "building in public",
   stack:     [
